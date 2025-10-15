@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-900 text-white font-sans;
+  }
+}
+
+@layer components {
+  .crypto-card {
+    @apply bg-gray-800 rounded-xl border border-gray-700 shadow-xl;
+  }
+  
+  .crypto-gradient {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  }
+  
+  .podium-gold {
+    background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+  }
+  
+  .podium-silver {
+    background: linear-gradient(135deg, #c0c0c0 0%, #e8e8e8 100%);
+    box-shadow: 0 0 20px rgba(192, 192, 192, 0.3);
+  }
+  
+  .podium-bronze {
+    background: linear-gradient(135deg, #cd7f32 0%, #daa520 100%);
+    box-shadow: 0 0 20px rgba(205, 127, 50, 0.3);
+  }
+  
+  .crypto-text-gradient {
+    background: linear-gradient(135deg, #8b5cf6 0%, #a855f7 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .positive-change {
+    @apply bg-green-500 text-green-900;
+  }
+  
+  .negative-change {
+    @apply bg-red-500 text-red-900;
+  }
+  
+  .crypto-glow {
+    box-shadow: 0 0 30px rgba(139, 92, 246, 0.2);
+  }
+}
